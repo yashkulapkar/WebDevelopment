@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Specificity & Cascade</title>
+</head>
+<style>
+    /* The Specificity of This Seclector is 1 */
+    h1{
+        color: aqua;
+    }
+    /* The Specificity of This Seclector is 10*/
+
+    /* .cyellow{
+        color: yellow !important;
+    } */
+    /* The Specificity of This Seclector is 1+10 = 11*/
+    /* 11 because Element Selector(h1) was 1  */
+    h1.cred{
+        color: red;
+    }
+    /* The Specificity of This Seclector is 10*/
+
+    .cblue{
+        color: blue;
+    }
+    /* Example Of Atrribute Selector abd The Specificity of This Seclector is 10*/
+    [data-x=a]{
+        background-color: rgb(223, 205, 205);
+    }
+</style>
+<body>
+    <div>
+        <h1 class="cyellow cred cblue" data-x="a">CSS SPECIFICITY</h1>
+    </div>
+     <img src="Cascade.PNG" alt="">
+     <img src="CSS Specificity.PNG" alt="">
+     <img src="Quiz.PNG" alt="">
+</body>
+</html>
