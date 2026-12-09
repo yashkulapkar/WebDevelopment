@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - More Selectors</title>
+    <style>
+       /* .box:first-child{
+        background-color: rgb(165, 159, 159);
+       }  */
+       .box::first-line{
+        color: blue;
+       }
+       /* .box:nth-child(2){
+        background-color: aquamarine;
+       } */
+       .box:nth-child(even){
+        background-color: blanchedalmond;
+       }
+       /* .box:nth-last-child(2){
+        background-color: aqua;
+       } */
+       .boxes *{
+        /* color: rgb(238, 167, 81); */
+        border: 2px solid black;
+       }
+       /* This is Called Selectors GROUP IN */
+       p, a, .box, [data-color="primary"]{
+        padding: 45px;
+       }
+       .box{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       }
+
+       .boxes::before{
+        content: "This a BEFORE Pseudeo Element";
+        background-color: rgb(39, 212, 255);
+       }
+       .boxes::after{
+        content: "This a AFTER Pseudeo Element";
+        background-color: rgb(39, 212, 255);
+       }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box">Hey I am A Box and Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam provident nisi obcaecati similique ab aperiam rerum, velit quaerat, culpa quisquam ullam? Aliquam, neque? Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum praesentium minima reprehenderit cum sequi minus qui amet, nisi laudantium velit quia nostrum enim molestiae corporis voluptates. Tempore, maxime voluptatem. Non ullam veritatis id rerum officiis veniam porro ipsam, corrupti temporibus qui blanditiis atque sequi. Esse totam nihil doloremque vitae dolor, sed aperiam distinctio voluptatibus sint velit!</div>
+        <div class="box">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem quisquam amet perferendis distinctio nihil deleniti illum ut corrupti! Quibusdam eligendi repudiandae nesciunt quas accusantium sequi quod odio dolor voluptatem error culpa quis illo et vero maxime, possimus tempora, similique nulla doloremque iure eaque nobis vel atque? Temporibus a quisquam reiciendis odio vitae blanditiis eius nostrum omnis.</div>
+        <div class="box">Hey I am A Box and Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus quam nam maxime adipisci ducimus vel eius nobis quae? Harum itaque cumque laboriosam. Quisquam, maxime. Exercitationem rem eos tempore alias, esse consequuntur? Quos alias aspernatur quam, quo ipsam minima hic dicta dolores corporis, fuga possimus corrupti?</div>
+    </div>
+</body>
+</html>
