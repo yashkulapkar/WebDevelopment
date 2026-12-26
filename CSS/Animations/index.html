@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 30vw;
+            height: 70vh;
+            background-color: blanchedalmond;
+        }
+        .box{
+        width: 80px;
+        height: 150px;
+        /* background-color: rgb(251, 255, 11);  */
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  
+        animation-name: YashAnimation; 
+        animation-duration: 2s;
+        /* animation-iteration-count: 2; */
+        animation-iteration-count: infinite;
+        /* animation-timing-function: ease-out; */
+        animation-delay: 4s;
+        /* animation-direction: alternate-reverse; */
+        /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+        /* animation-fill-mode: forwards; */
+        /* animation-fill-mode: backwards; */
+        }
+        .box2{
+            width: 80px;
+            height: 150px;
+            animation-name: YashAnimation2;
+            animation-duration: 3s;
+            animation-delay: 3s;
+            animation-iteration-count: 3;
+            background-color: yellow;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        @keyframes YashAnimation {
+            from{
+                background-color: yellow;
+            }
+            to{
+                transform: translateX(1000px);
+                /* transform: translateY(500px); */
+                background-color: rgb(5, 163, 255);
+            }
+            
+        }
+        @keyframes YashAnimation2 {
+            from{
+                background-color: aqua;
+            }
+            to{
+                background-color: chocolate;
+            }
+            0%{
+                transform: rotate(100deg);
+            }
+            20%{
+                transform: rotate(200deg);
+            }
+            50%{
+                transform: rotate(220deg);
+            }
+            80%{
+                transform: rotate(300deg);
+            }
+            100%{
+                transform: rotate(350deg);
+            }
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Box</div>
+        <div class="box2">Box2</div>
+    </div>
+</body>
+</html>
