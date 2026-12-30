@@ -1,0 +1,33 @@
+img{
+            height: 350px;
+            width: 360px;
+            /* filter: blur(3px); */
+        }
+        .img1{
+            filter: brightness(125%) contrast(147%) ;
+            /* filter: contrast(147%); */
+        }
+        .img2{
+            filter: invert(1);
+            /* filter: opacity(0.4); */
+        }
+        .img3{
+            /* filter: grayscale(100%) ; */
+            filter: sepia(100%);
+        }
+        .parent{
+            display: flex;
+            justify-content:center;
+        }
+        a{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: aquamarine;
+            border: 2px solid black;
+            border-radius: 56px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 89px;
+            height: 44px;
+        }
