@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Object-fit & Object-cover</title>
+    <style>
+        .container{
+            height: 488px;
+            width: 500px;
+            border: 2px solid black;
+            background-color: aquamarine;
+        }
+        img{
+            height: 488px;
+            width: 500px;
+            /* object-fit: cover; */
+            /* object-fit: fill; */
+            /* object-position: top; */
+            /* object-position: bottom; */
+            object-position: none;
+        }
+        .box{
+            height: 488px;
+            width: 500px;
+            border: 2px solid black;
+            background-color: aqua;
+            display: flex;
+            gap: 10px;
+        }
+        .box img{
+            height: 488px;
+            width: 500px;
+            object-fit: contain;
+            
+        }
+        .back{
+            height: 444px;
+            width: 555px;
+            background-image: url(https://static.vecteezy.com/system/resources/thumbnails/020/451/190/small/beautiful-image-of-lake-braies-in-trentino-alto-adige-in-the-unesco-heritage-dolomites-a-morning-in-the-summer-of-2018-free-photo.jpg);
+            background-position: center center;
+            border: 2px solid black;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://gratisography.com/wp-content/uploads/2025/05/gratisography-moon-robot-800x525.jpg" alt="image">
+        
+    </div>
+    <div class="box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRijFWnaEROhzhUrzFrTJf7Z6wUtV3m4-Y2BDN4EohOYo7OYmsnjble0Z5v&s=10" alt="image">
+    </div>
+<div class="back">
+
+</div>
+</body>
+</html>
