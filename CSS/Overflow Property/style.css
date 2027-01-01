@@ -1,0 +1,17 @@
+.box{
+            width: 80vh;
+            height: 54vh;
+            border: 2px solid black;
+            /*👇OVERFLOW PROPERTIES 👇*/
+            /* overflow: scroll; */
+            /* overflow: auto; */
+            /* white-space: nowrap; */
+            /* text-overflow: ellipsis; */
+            /* overflow-x: hidden; */
+            overflow: auto hidden;
+            /* overflow-y: scroll; */
+            /* overflow: hidden auto; */
+            /* overflow: scroll auto; */
+            /* overflow: scroll hidden; */
+            
+        }
